@@ -11,7 +11,7 @@
 	},
 	"description": "Turn any Drizzle schema, or a live Postgres, MySQL, MariaDB or SQLite database, into DBML: tables, enums, keys, indexes, checks, relations and notes, with one model behind both.",
 	"devDependencies": {
-		"@absolutejs/changelog": "^0.6.0",
+		"@absolutejs/changelog": "^0.10.3",
 		"@dbml/core": "12.1.0",
 		"@electric-sql/pglite": "0.5.15",
 		"@stylistic/eslint-plugin-ts": "4.2.0",
