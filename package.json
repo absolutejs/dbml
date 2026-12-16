@@ -1,4 +1,7 @@
 {
+	"absolutejs": {
+		"manifestContract": 2
+	},
 	"author": "Alex Kahn",
 	"bin": {
 		"absolute-dbml": "./dist/cli.js"
@@ -44,6 +47,12 @@
 			"import": "./dist/drizzle-source/index.js",
 			"types": "./dist/drizzle-source/index.d.ts"
 		},
+		"./manifest": {
+			"default": "./manifest.mjs",
+			"import": "./manifest.mjs",
+			"types": "./manifest.d.mts"
+		},
+		"./manifest.json": "./manifest.json",
 		"./mysql": {
 			"default": "./dist/mysql/index.js",
 			"import": "./dist/mysql/index.js",
@@ -65,7 +74,10 @@
 		"LICENSE",
 		"README.md",
 		"changelog.json",
-		"dist"
+		"dist",
+		"manifest.json",
+		"manifest.mjs",
+		"manifest.d.mts"
 	],
 	"homepage": "https://github.com/absolutejs/dbml",
 	"keywords": [
@@ -117,5 +129,5 @@
 	},
 	"type": "module",
 	"types": "./dist/index.d.ts",
-	"version": "0.5.1"
+	"version": "0.5.2"
 }

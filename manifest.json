@@ -1,0 +1,28 @@
+{
+	"contract": 2,
+	"discovery": {
+		"intents": [
+			"generate DBML diagrams from a Drizzle schema or a live database"
+		],
+		"keywords": [
+			"database",
+			"dbml"
+		]
+	},
+	"identity": {
+		"category": "database",
+		"description": "Turn any Drizzle schema, or a live Postgres, MySQL, MariaDB or SQLite database, into DBML: tables, enums, keys, indexes, checks, relations and notes, with one model behind both.",
+		"docsUrl": "https://github.com/absolutejs/dbml",
+		"name": "@absolutejs/dbml",
+		"tagline": "Generate DBML diagrams from a Drizzle schema or a live database"
+	},
+	"integration": {
+		"description": "Run the absolute-dbml command from the project directory. Import @absolutejs/dbml in application code. Additional entry points include ./dbml, ./drizzle, ./drizzle-source, ./mysql, ./postgres.",
+		"mode": "code-first"
+	},
+	"settings": {
+		"properties": {},
+		"type": "object"
+	},
+	"wiring": []
+}

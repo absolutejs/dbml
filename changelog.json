@@ -5,6 +5,16 @@
 		{
 			"changes": [
 				{
+					"kind": "added",
+					"summary": "Expose a contract 2 package manifest for discovery by developers, agent catalogs and Doctor."
+				}
+			],
+			"date": "2026-12-16",
+			"version": "0.5.2"
+		},
+		{
+			"changes": [
+				{
 					"detail": "groupByPrefix splits a group holding more than 40% of the tables by its next word (`commerce_inventory`, `commerce_purchase`, ...), what fits no smaller group staying in it, so an app whose tables nearly all share one prefix still gets groups that help.",
 					"kind": "changed",
 					"summary": "A prefix most tables share is grouped by its next word",

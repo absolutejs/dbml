@@ -182,6 +182,7 @@ export default [
 			'tsconfig.build.json',
 			'tsconfig.json',
 			'package.json',
+			'manifest.json',
 			'.prettierrc.json'
 		],
 		rules: {
@@ -193,6 +194,7 @@ export default [
 			'tsconfig.build.json',
 			'tsconfig.json',
 			'package.json',
+			'manifest.json',
 			'.prettierrc.json'
 		],
 		rules: {
