@@ -132,3 +132,10 @@ directly instead of parsing the text back.
 ## License
 
 MIT
+
+## Health
+
+`@absolutejs/dbml` has no health checks, and needs none: it runs at development
+or build time. Reading a Drizzle schema needs no I/O, and reading a live
+database throws the driver's error to the caller, so a failure is seen where it
+happens.
