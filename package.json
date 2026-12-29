@@ -1,6 +1,6 @@
 {
 	"absolutejs": {
-		"manifestContract": 2
+		"doctorContract": 1, "doctorHostChecks": true, "manifestContract": 2
 	},
 	"author": "Alex Kahn",
 	"bin": {
@@ -31,39 +31,31 @@
 			"default": "./dist/index.js",
 			"import": "./dist/index.js",
 			"types": "./dist/index.d.ts"
-		},
-		"./dbml": {
+		}, "./dbml": {
 			"default": "./dist/dbml/index.js",
 			"import": "./dist/dbml/index.js",
 			"types": "./dist/dbml/index.d.ts"
-		},
-		"./drizzle": {
+		}, "./diagnostics": "./diagnostics.mjs", "./drizzle": {
 			"default": "./dist/drizzle/index.js",
 			"import": "./dist/drizzle/index.js",
 			"types": "./dist/drizzle/index.d.ts"
-		},
-		"./drizzle-source": {
+		}, "./drizzle-source": {
 			"default": "./dist/drizzle-source/index.js",
 			"import": "./dist/drizzle-source/index.js",
 			"types": "./dist/drizzle-source/index.d.ts"
-		},
-		"./manifest": {
+		}, "./manifest": {
 			"default": "./manifest.mjs",
 			"import": "./manifest.mjs",
 			"types": "./manifest.d.mts"
-		},
-		"./manifest.json": "./manifest.json",
-		"./mysql": {
+		}, "./manifest.json": "./manifest.json", "./mysql": {
 			"default": "./dist/mysql/index.js",
 			"import": "./dist/mysql/index.js",
 			"types": "./dist/mysql/index.d.ts"
-		},
-		"./postgres": {
+		}, "./postgres": {
 			"default": "./dist/postgres/index.js",
 			"import": "./dist/postgres/index.js",
 			"types": "./dist/postgres/index.d.ts"
-		},
-		"./sqlite": {
+		}, "./sqlite": {
 			"default": "./dist/sqlite/index.js",
 			"import": "./dist/sqlite/index.js",
 			"types": "./dist/sqlite/index.d.ts"
@@ -77,7 +69,8 @@
 		"dist",
 		"manifest.json",
 		"manifest.mjs",
-		"manifest.d.mts"
+		"manifest.d.mts",
+		"diagnostics.mjs"
 	],
 	"homepage": "https://github.com/absolutejs/dbml",
 	"keywords": [
@@ -129,5 +122,5 @@
 	},
 	"type": "module",
 	"types": "./dist/index.d.ts",
-	"version": "0.5.2"
+	"version": "0.5.3"
 }
